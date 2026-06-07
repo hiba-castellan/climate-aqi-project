@@ -123,7 +123,7 @@ Beyond raw sensor data, the pipeline creates domain-informed features:
 
 ### 1. Clone the repository
 ```powershell
-git clone https://github.com/YOUR_USERNAME/climate-aqi-project.git
+git clone https://github.com/hiba-castellan/climate-aqi-project.git
 cd climate-aqi-project
 ```
 
