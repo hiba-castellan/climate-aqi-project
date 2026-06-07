@@ -168,12 +168,12 @@ jupyter>=1.0
 
 ---
 
-## 👤 Author
+## 👤 HIBA V S
 
-**[Your Name]**  
-Data Scientist | Climate Tech Enthusiast  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) · [Portfolio](https://yourportfolio.com)
+**HIBA**  
+Data Scientist | ML Enthusiast  
+📧 hibasareef@gmail.com  
+🔗 [LinkedIn](https://linkedin.com/in/hiba-v-s) 
 
 ---
 
